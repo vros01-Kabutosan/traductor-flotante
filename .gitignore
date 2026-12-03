@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Local runtime files
+traductor_config.json
+traductor_selftest.log
+traductor_error.log

@@ -1,0 +1,5 @@
+deep-translator>=1.11.4
+pynput>=1.7.6
+pyperclip>=1.8.2
+pystray>=0.19.5
+pillow>=10.0.0
